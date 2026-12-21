@@ -41,3 +41,9 @@ swiggy-care-copilot/
 ```bash
 python -m tests.test_api
 python -m tests.test_pipeline
+
+## Key Results Summary
+- **Customer Segmentation (Part B):** K-Means (`K=3`) across 1,048 unique customers.
+- **Refund-Risk Champion (Part B):** Tuned XGBoost (`models/model_v2.pkl`) with Test ROC AUC **0.7959** and cost-optimal threshold **0.2** (FP = INR 15, FN = INR 120).
+- **NLP Ticket Classifier (Part C):** TF-IDF (1–2 n-grams) classifier saved in `models/ticket_classifier.pkl`.
+- **Policy RAG (Part D):** Local `all-MiniLM-L6-v2` index over 12 Swiggy Care policies (`P01`–`P12`) with abstention threshold `0.30`.
