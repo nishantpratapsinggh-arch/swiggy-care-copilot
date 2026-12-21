@@ -35,3 +35,9 @@ swiggy-care-copilot/
 │   ├── rag.py                # Local policy RAG indexing & retrieval
 │   └── api.py                # FastAPI service unifying all components
 └── requirements.txt          # Pinned Python dependencies
+
+## Running Tests
+
+```bash
+python -m tests.test_api
+python -m tests.test_pipeline
